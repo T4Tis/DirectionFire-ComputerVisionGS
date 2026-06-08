@@ -1,4 +1,5 @@
 # DirectionFire — Forest Fire Detection
+Nome:Isaac Maranho Destro  RM:97847
 
 Módulo de Visão Computacional do sistema DirectionFire.
 Detecta incêndios florestais via satelite em imagens e classifica o nível de severidade.
